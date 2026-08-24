@@ -7,8 +7,8 @@ Assign your current academic year at Zaio
 Print the sentence:
 My name is ___ and I am in year ___'''
 
-StudentName = 'Sihle Mkhwanazi'
+studentName = 'Sihle Mkhwanazi'
 yearOfStudy =  2026
 
 
-print(f"My name is {StudentName} and I am in year {yearOfStudy}")
+print(f"My name is {studentName} and I am in year {yearOfStudy}")
